@@ -60,7 +60,6 @@ Model evaluation metrics include:
 ## Documentation
 - [View Project Report](SMART%20AGRICULTURE%20PIPELINE.pdf)
 - [Original Team Repository](https://github.com/BangNopall/smart-agriculture-pipeline)
-- [Interactive Dashboard](http://54.179.70.136/)
 
 ## Sustainable Development Goals
 SDG 2 - Zero Hunger
